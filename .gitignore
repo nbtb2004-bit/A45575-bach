@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Dữ liệu lớn sinh ra khi chạy (giữ lại data/sample/ để nộp)
+data/raw/
+data/clean/
+data/serving/
+data/stream_in/
+data/checkpoints/
+data/bench_*/
+
+# Spark / Hadoop
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.zip
